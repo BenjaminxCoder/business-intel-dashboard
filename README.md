@@ -15,7 +15,7 @@ Built by **Benjamin Torres** · [GitHub](https://github.com/BenjaminxCoder)
 - Displays results in a live dashboard with name, address, phone, website, 
   and hours
 - Exports clean CSV data with one click
-- Works for any city — Seattle, Bellevue, New York, Chicago, anywhere
+- Works for any city: Seattle, Bellevue, New York, Chicago, anywhere
 
 ## 🖥️ Live Demo
 
