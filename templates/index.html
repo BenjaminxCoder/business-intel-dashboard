@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Intel Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>📍 Business Intel Dashboard</h1>
+            <p class="subtitle">Local business data powered by OpenStreetMap</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Search Form -->
+        <section class="search-section">
+            <form action="/scrape" method="post" class="search-form">
+                <div class="form-group">
+                    <label for="category">Business Category</label>
+                    <select name="category" id="category">
+                        <option value="restaurant">Restaurant</option>
+                        <option value="cafe">Cafe</option>
+                        <option value="bar">Bar</option>
+                        <option value="gym">Gym</option>
+                        <option value="pharmacy">Pharmacy</option>
+                        <option value="hotel">Hotel</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="city">City</label>
+                    <input type="text" name="city" id="city" placeholder="e.g. Seattle" value="{{ city }}">
+                </div>
+                <div class="form-group">
+                    <label for="max_results">Max Results</label>
+                    <input type="number" name="max_results" id="max_results" value="50" min="10" max="100">
+                </div>
+                <button type="submit" class="btn-scrape">🔍 Fetch Data</button>
+            </form>
+        </section>
+
+        <!-- Stats Bar -->
+        {% if businesses %}
+        <section class="stats-bar">
+            <div class="stat">
+                <span class="stat-number">{{ count }}</span>
+                <span class="stat-label">Businesses Found</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">{{ category | capitalize }}</span>
+                <span class="stat-label">Category</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">{{ city }}</span>
+                <span class="stat-label">City</span>
+            </div>
+            <a href="/export" class="btn-export">⬇ Export CSV</a>
+        </section>
+
+        <!-- Business Table -->
+        <section class="table-section">
+            <table class="business-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Business Name</th>
+                        <th>Address</th>
+                        <th>Phone</th>
+                        <th>Website</th>
+                        <th>Hours</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for biz in businesses %}
+                    <tr>
+                        <td>{{ loop.index }}</td>
+                        <td class="biz-name">{{ biz.name }}</td>
+                        <td>
+                            {% if biz.housenumber != "N/A" and biz.housenumber != "" %}
+                                {{ biz.housenumber }} {{ biz.address }}
+                            {% else %}
+                                {{ biz.address }}
+                            {% endif %}
+                        </td>
+                        <td>{{ biz.phone }}</td>
+                        <td>
+                            {% if biz.website != "N/A" %}
+                                <a href="{{ biz.website }}" target="_blank">Visit ↗</a>
+                            {% else %}
+                                N/A
+                            {% endif %}
+                        </td>
+                        <td>{{ biz.opening_hours }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </section>
+        {% else %}
+        <div class="empty-state">
+            <p>No data yet — use the form above to fetch business data.</p>
+        </div>
+        {% endif %}
+    </main>
+
+    <footer>
+        <p>Built by <strong>Benjamin Torres</strong> · Data via OpenStreetMap · 
+        <a href="https://github.com/BenjaminxCoder" target="_blank">GitHub</a></p>
+    </footer>
+</body>
+</html>

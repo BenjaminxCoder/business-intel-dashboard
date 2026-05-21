@@ -1,0 +1,51 @@
+name,category,city,address,housenumber,phone,website,opening_hours,lat,lon,scraped_at
+Basil Viet Kitchen,restaurant,Seattle,University Way Northeast,4002,N/A,N/A,Mo-Fr 11:00-21:00; Sa-Su 11:00-20:00,47.6554523,-122.3131495,2026-05-21 15:55:41
+Carmelo’s Tacos,restaurant,Seattle,Broadway East,101,N/A,N/A,N/A,47.6188627,-122.3210607,2026-05-21 15:55:41
+Beth's Cafe,restaurant,Seattle,Aurora Avenue North,7311,+1-206-782-5588,https://www.bethscafe.com/,Tu-Fr 07:00-14:00;Sa-Su 07:00-15:00,47.6821453,-122.344708,2026-05-21 15:55:41
+Luna Park Cafe,restaurant,Seattle,Southwest Avalon Way,2918,+1-206-935-7250,https://lunaparkcafe.com/,Mo-Su 08:00-15:00,47.5706768,-122.3710361,2026-05-21 15:55:41
+Bonjour Việt Nam,restaurant,Seattle,California Avenue Southwest,4509,N/A,https://bonjourvietnam.us,N/A,47.5626236,-122.3869793,2026-05-21 15:55:41
+Maharaja Cuisine of India,restaurant,Seattle,California Avenue Southwest,4542,N/A,https://maharajawestseattle.com/,N/A,47.5616219,-122.3865536,2026-05-21 15:55:41
+Easy Street Cafe,restaurant,Seattle,California Avenue Southwest,4557,N/A,N/A,N/A,47.5613144,-122.3869904,2026-05-21 15:55:41
+Indofusion,restaurant,Seattle,California Avenue Southwest,4719,N/A,N/A,N/A,47.560547,-122.3870188,2026-05-21 15:55:41
+Matador,restaurant,Seattle,California Avenue Southwest,4546,N/A,https://matadorseattle.com/,"Su-Th 11:00-24:00, Fr,Sa 11:00-01:00",47.5615325,-122.3865474,2026-05-21 15:55:41
+Lotus on the Beach,restaurant,Seattle,Alki Avenue Southwest,2768,N/A,N/A,N/A,47.5786654,-122.4116777,2026-05-21 15:55:41
+New Luck Toy,restaurant,Seattle,California Avenue Southwest,5905,N/A,http://newlucktoy.bar/,We-Su 16:00-21:00,47.550119,-122.3873209,2026-05-21 15:55:41
+Pink Salt,restaurant,Seattle,West McGraw Street,3321,+1 206-284-7305,https://pinksaltseattle.com/,N/A,47.6394257,-122.4006017,2026-05-21 15:55:41
+Nikos Gyros,restaurant,Seattle,32nd Avenue West,2231,+1-206-285-4778,N/A,N/A,47.6392646,-122.3985109,2026-05-21 15:55:41
+Kinnaree,restaurant,Seattle,West McGraw Street,3311,N/A,N/A,N/A,47.639426,-122.4001996,2026-05-21 15:55:41
+El Ranchon,restaurant,Seattle,West McGraw Street,3416,+1-206-281-9233,N/A,N/A,47.6396937,-122.4019686,2026-05-21 15:55:41
+Gim Wah,restaurant,Seattle,West McGraw Street,3418,N/A,N/A,N/A,47.6396968,-122.4020842,2026-05-21 15:55:41
+Smoking Monkey Pizza,restaurant,Seattle,West McGraw Street,3111,N/A,https://www.smokingmonkeypizza.com,N/A,47.639223,-122.3976471,2026-05-21 15:55:41
+Pizza Il Villaggio,restaurant,Seattle,West McGraw Street,3208,N/A,https://pizza-villaggio.com/,N/A,47.639709,-122.398783,2026-05-21 15:55:41
+Ichiro Sushi & Teriyaki,restaurant,Seattle,32nd Avenue West,2434,N/A,N/A,N/A,47.640667,-122.3981604,2026-05-21 15:55:41
+Mondello Ristorante,restaurant,Seattle,33rd Avenue West,2425,+1-206-352-8700,https://mondelloristorante.com/,"Mo-Th 11:30-14:30,17:00-21:30; Fr-Sa 11:30-14:30,17:00-22:00; Su 17:00-21:30",47.6402279,-122.399799,2026-05-21 15:55:41
+Flying Squirrel Pizza,restaurant,Seattle,N/A,,N/A,http://flyingsquirrelpizza.com,N/A,47.6892671,-122.3228006,2026-05-21 15:55:41
+Himitsu Teriyaki,restaurant,Seattle,Lake City Way Northeast,8014,+1-206-524-9929,https://himitsuteriyaki.menu11.com/,Mo-Fr 10:30-21:00; Sa 11:00-21:00,47.6869038,-122.3124639,2026-05-21 15:55:41
+Smile Thai Cuisine,restaurant,Seattle,Latona Avenue Northeast,6411,N/A,N/A,N/A,47.6755809,-122.3256061,2026-05-21 15:55:41
+Red Mill Burgers,restaurant,Seattle,North 67th Street,312,+1-206-783-6362,https://redmillburgers.com/,We-Sa 11:00-21:00; Su 12:00-20:00,47.6778315,-122.3546696,2026-05-21 15:55:41
+Kisaku Sushi,restaurant,Seattle,North 55th Street,2101,N/A,https://kisaku.com,N/A,47.668582,-122.3331798,2026-05-21 15:55:41
+Restaurant Christine,restaurant,Seattle,North 56th Street,2227,N/A,https://restaurantchristineseattle.com,N/A,47.6688385,-122.3318278,2026-05-21 15:55:41
+Happy Lemon,restaurant,Seattle,25th Avenue Southwest,9025,N/A,N/A,N/A,47.5226736,-122.3655616,2026-05-21 15:55:41
+Noodle Bar,restaurant,Seattle,Yale Avenue North,422,N/A,N/A,N/A,47.6224942,-122.3302536,2026-05-21 15:55:41
+Sunny Hill,restaurant,Seattle,Northwest 85th Street,3127,+1-206-659-0355,https://www.sunnyhillseattle.com/,"Mo,We-Fr 16:00-21:00; Tu off; Sa-Su 12:00-21:00",47.6903909,-122.3979721,2026-05-21 15:55:41
+Dick's Drive-In - Holman Road,restaurant,Seattle,Holman Road Northwest,9208,+1-206-783-5233,https://www.ddir.com/locations/holman-road,Mo-Su 10:30-02:00,47.6964379,-122.371682,2026-05-21 15:55:41
+Tacos & Beer,restaurant,Seattle,N/A,,N/A,N/A,N/A,47.6968423,-122.3722309,2026-05-21 15:55:41
+A Lamb’s Quandary,restaurant,Seattle,Northwest 70th Street,1418,N/A,https://www.alambsquandary.com,N/A,47.6796262,-122.3745013,2026-05-21 15:55:41
+Brimmer & Heeltap,restaurant,Seattle,N/A,,+1-206-420-2534,https://www.brimmerandheeltap.com/,N/A,47.6685259,-122.3631168,2026-05-21 15:55:41
+Italio,restaurant,Seattle,Northwest 85th Street,305,N/A,https://www.italiopizzapasta.com/,N/A,47.6903568,-122.361061,2026-05-21 15:55:41
+Georgia's Greek Restaurant & Deli,restaurant,Seattle,Lake City Way Northeast,8007,+1-206-783-1228,https://georgiasgreektogo.com/,We-Su 16:00-20:00,47.6871861,-122.3128724,2026-05-21 15:55:41
+Taqueria Tequila,restaurant,Seattle,Northwest 85th Street,301,N/A,N/A,N/A,47.6903392,-122.3608285,2026-05-21 15:55:41
+Las Margaritas,restaurant,Seattle,N/A,,N/A,N/A,"Su-Th 11:00-21:30; Fr,Sa 11:00-22:00",47.7339391,-122.3445722,2026-05-21 15:55:41
+Pagliacci Pizza,restaurant,Seattle,N/A,,N/A,https://www.pagliacci.com/location/capitol-hill-miller-st,Su-Th 11:00-23:00; Fr-Sa 11:00-00:00,47.6414613,-122.319895,2026-05-21 15:55:41
+Manna Teriyaki,restaurant,Seattle,N/A,,N/A,N/A,Mo-Fr 11:00-20:30; Sa 11:00-20:00,47.7099298,-122.3002582,2026-05-21 15:55:41
+Luciano's Pizza,restaurant,Seattle,N/A,,+1-206-745-7435,https://www.lucianoslakecity.com/,Mo 11:00-21:00; Tu-Sa 11:00-22:00; Su 12:00-21:00,47.7100327,-122.3001777,2026-05-21 15:55:41
+Maggie Bluffs,restaurant,Seattle,West Marina Place,2601,N/A,https://maggiebluffs.com,N/A,47.6302742,-122.3911337,2026-05-21 15:55:41
+Nori Presto,restaurant,Seattle,15th Avenue Northeast,12354,+1-206-367-3440,https://noripresto.com/,Mo-Sa 11:00-20:30,47.7191381,-122.3121619,2026-05-21 15:55:41
+Secret Fort,restaurant,Seattle,North 45th Street,1911,N/A,https://www.secretfortseattle.com/,N/A,47.6612793,-122.3344738,2026-05-21 15:55:41
+Palisade,restaurant,Seattle,West Marina Place,2601,N/A,https://www.palisaderestaurant.com/,N/A,47.6303796,-122.3915164,2026-05-21 15:55:41
+Magic Masala,restaurant,Seattle,North 85th Street,101,+1-206-566-5970,https://magicmasalaindian.com,N/A,47.6904007,-122.357756,2026-05-21 15:55:41
+The Ballard Cut,restaurant,Seattle,Northwest Market Street,2221,+1-206-829-8963,https://theballardcut.com,Mo-Th 16:00-23:00; Fr 16:00-23:00; Sa 14:00-23:00; Su 14:00-21:00,47.6685144,-122.385856,2026-05-21 15:55:41
+Chuan House,restaurant,Seattle,University Way Northeast,4509,N/A,N/A,N/A,47.6616178,-122.3133074,2026-05-21 15:55:41
+Taste of Xi'an,restaurant,Seattle,University Way Northeast,4523,+1-206-231-9999,https://www.39miles.com/z/03175784,"Mo-Fr 11:00-15:30, 17:00-21:30; Sa-Su 11:00-21:30",47.6619742,-122.3133017,2026-05-21 15:55:41
+Ban Hua Sai,restaurant,Seattle,Roosevelt Way Northeast,9400,N/A,N/A,"Mo,Tu 16:00-21:00; We,Th 16:00-21:30; Fr,Sa 11:00-14:30,16:00-22:00",47.6968584,-122.3173709,2026-05-21 15:55:41
+Via Tribunali - Capitol Hill,restaurant,Seattle,East Pike Street,913,+1-206-322-9234,https://www.viatribunali.com/capitol-hill/,Su-Th 16:00-23:00; Fr-Sa 16:00-00:00,47.6139546,-122.319989,2026-05-21 15:55:41

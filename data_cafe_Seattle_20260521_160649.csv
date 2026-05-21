@@ -1,0 +1,51 @@
+name,category,city,address,housenumber,phone,website,opening_hours,lat,lon,scraped_at
+Lula Coffee,cafe,Seattle,California Avenue Southwest,4453,N/A,http://www.lulacoffee.com,N/A,47.5632158,-122.3869867,2026-05-21 16:06:49
+Uptown Espresso,cafe,Seattle,Southwest Edmunds Street,4301,+1-206-935-3753,https://velvetfoam.com/,Mo-Fr 06:00-17:00; Sa-Su 07:00-17:00,47.5591717,-122.3875646,2026-05-21 16:06:49
+Alki Coffee Co.,cafe,Seattle,Alki Avenue Southwest,2742,N/A,https://alkicoffeeco.com,N/A,47.5788221,-122.4112033,2026-05-21 16:06:49
+Starbucks,cafe,Seattle,West McGraw Street,3300,+1-206-298-3390,https://www.starbucks.com/store-locator/store/16154/magnolia-3300-w-mc-graw-street-100-seattle-wa-981993246-us,N/A,47.6397122,-122.399808,2026-05-21 16:06:49
+Uptown Espresso,cafe,Seattle,West McGraw Street,3223,N/A,https://velvetfoam.com/,N/A,47.639422,-122.3994577,2026-05-21 16:06:49
+Serendipity Cafe,cafe,Seattle,West McGraw Street,3222,+1-206-282-9866,https://www.serendipitycafeandlounge.com/,N/A,47.6397036,-122.399429,2026-05-21 16:06:49
+Nutty Squirrel Gelato - Magnolia,cafe,Seattle,33rd Avenue West,2425,N/A,N/A,N/A,47.6403282,-122.3997907,2026-05-21 16:06:49
+Mighty-O Donuts,cafe,Seattle,North 55th Street,2110,N/A,https://www.mightyo.com/,N/A,47.6687913,-122.33323,2026-05-21 16:06:49
+Zeitgeist Coffee,cafe,Seattle,South Jackson Street,171,+1-206-583-0497,https://www.zeitgeistcoffee.com/,Mo-Sa 07:00-14:00; Su 08:00-14:00,47.599091,-122.331856,2026-05-21 16:06:49
+Herkimer Coffee - Phinney Ridge,cafe,Seattle,Greenwood Avenue North,7320,+1-206-784-0202,https://herkimercoffee.com/,Mo-Fr 06:00-18:00; Sa-Su 06:30-18:00,47.6824348,-122.3551067,2026-05-21 16:06:49
+Fiore Sunset Hill,cafe,Seattle,Northwest 85th Street,3125,+1 206-706-7580,N/A,Mo-Su 07:00-17:00,47.6904588,-122.3980417,2026-05-21 16:06:49
+Turtle Coffee,cafe,Seattle,N/A,,N/A,N/A,Mo-Fr 07:00-16:00; Sa-Su 08:00-16:00,47.694443,-122.3748929,2026-05-21 16:06:49
+Dough Joy,cafe,Seattle,Northwest Market Street,2052,N/A,https://doughjoydonuts.com,We-Th 08:00-16:00; Fr-Sa 07:00-21:00; Su 07:00-16:00,47.6688461,-122.3843499,2026-05-21 16:06:49
+Valentina's Café,cafe,Seattle,Leary Avenue Northwest,5405,N/A,https://www.valentinascafe.com,N/A,47.6669699,-122.3827493,2026-05-21 16:06:49
+The Dish,cafe,Seattle,Leary Way Northwest,4358,N/A,http://thedishseattle.com,"We-Su 08:00-13:45; Mo,Tu off",47.6603199,-122.3657841,2026-05-21 16:06:49
+Café Urban Bakery,cafe,Seattle,East Green Lake Drive North,7850,+1-206-524-7951,N/A,N/A,47.6857444,-122.336541,2026-05-21 16:06:49
+Café On The Ave,cafe,Seattle,University Way Northeast,4201,+1-206-632-6001,http://cafeontheave.com,06:30-24:00,47.6584393,-122.3133866,2026-05-21 16:06:49
+Bobalust,cafe,Seattle,N/A,,N/A,N/A,"Su-Th 13:00-22:00; Fr,Sa 13:00-23:00",47.6628191,-122.3132723,2026-05-21 16:06:49
+Seattle Best Tea Co.,cafe,Seattle,University Way Northeast,4505,N/A,N/A,"Tu,We,Su 11:00-20:00; Fr,Sa 11:00-21:00; Mo,Th off",47.6614794,-122.313301,2026-05-21 16:06:49
+Herkimer Coffee - Ravenna,cafe,Seattle,University Way Northeast,5611,N/A,N/A,Mo-Su 07:00-14:00,47.669801,-122.3132234,2026-05-21 16:06:49
+Starbucks,cafe,Seattle,Utah Avenue South,2401,+1-206-467-2766,https://www.starbucks.com/store-locator/store/1021391/sodo-reserve-store-2401-utah-ave-s-seattle-wa-981341436-us,N/A,47.580644,-122.3353602,2026-05-21 16:06:49
+Caffe Vita,cafe,Seattle,Fremont Avenue North,4301,N/A,https://www.caffevita.com,07:00-17:00,47.659062,-122.3501761,2026-05-21 16:06:49
+Eltana Bagels,cafe,Seattle,12th Avenue,1538,N/A,https://eltana.com/,07:00-16:00,47.615021,-122.316641,2026-05-21 16:06:49
+Stitch Cafe,cafe,Seattle,East Pine Street,1408,N/A,https://stitch.cafe,Mo-Su 10:00-18:00,47.6154362,-122.3135746,2026-05-21 16:06:49
+Mas Café,cafe,Seattle,North 34th Street,1906,N/A,N/A,Mo-Fr 06:30-15:00; Sa 08:00-14:00,47.6481547,-122.3345878,2026-05-21 16:06:49
+Chocolati Café,cafe,Seattle,North 45th Street,1716,+1-206-633-7765,https://www.chocolati.com/,08:00-19:30,47.6614926,-122.336844,2026-05-21 16:06:49
+Fuel,cafe,Seattle,North 45th Street,1705,N/A,https://www.fuelcoffeeseattle.com,Mo-Fr 06:00-20:00; Sa-Su 07:00-19:00,47.6612827,-122.336944,2026-05-21 16:06:49
+Boathouse Deli,cafe,Seattle,Westlake Avenue North,1818,N/A,N/A,N/A,47.6353957,-122.3398693,2026-05-21 16:06:49
+Starbucks,cafe,Seattle,15th Avenue Northeast,4000,+1-206-685-2709,https://www.starbucks.com/store-locator/store/1019647/univ-washington-suzzallo-libr-4000-15th-ave-ne-seattle-wa-98105-us,Su 13:00-19:00; Mo-Fr 08:00-19:00; Sa closed,47.6556026,-122.308621,2026-05-21 16:06:49
+E.T.G. Coffee,cafe,Seattle,Fremont Place North,3512,+1-206-633-3685,http://etgcoffee.com/,06:00-18:00,47.6509602,-122.3504187,2026-05-21 16:06:49
+Lighthouse Roasters,cafe,Seattle,North 43rd Street,400,+1-206-633-4775,https://www.lighthouseroasters.com,Mo-Su 08:00-16:00,47.6590626,-122.3542449,2026-05-21 16:06:49
+Starbucks,cafe,Seattle,12th Avenue,800,+1-206-329-8028,https://www.starbucks.com/store-locator/store/18529/12-th-columbia-800-12-th-ave-seattle-wa-981224410-us,Mo-Fr 04:30-22:00; Sa-Su 04:30-20:00,47.6093696,-122.3165764,2026-05-21 16:06:49
+By George,cafe,Seattle,N/A,,N/A,https://hfs.uw.edu/Eat/dining-hours/By-George,Mo-Fr 07:30-15:00,47.6562507,-122.310505,2026-05-21 16:06:49
+Cafe Lulu,cafe,Seattle,Latona Avenue Northeast,6417,N/A,http://cafeluluseattle.com,Mo-Fr 06:30-14:00; Sa-Su 07:30-14:00,47.6756476,-122.3255978,2026-05-21 16:06:49
+Mediterranean Mix,cafe,Seattle,1st Avenue South,205,+1-206-341-9265,N/A,N/A,47.6006761,-122.334398,2026-05-21 16:06:49
+Bulldog News & Cafe,cafe,Seattle,University Way Northeast,4208,N/A,N/A,"Mo-Fr 07:00-18:00; Sa,Su 09:00-18:00",47.6585573,-122.3130437,2026-05-21 16:06:49
+Cafe Solstice,cafe,Seattle,University Way Northeast,4116,N/A,N/A,Mo-Th 06:30-23:00; Fr 06:30-21:00; Sa 07:00-21:00; Su 07:00-23:00,47.6574105,-122.3130573,2026-05-21 16:06:49
+Theo’s Gyros,cafe,Seattle,Stone Way North,4615,+1-206-660-7505,https://www.theosgyrosseattle.com,"Tu-Th 11:00-14:00,17:00-21:00; Fr-Sa 11:00-14:00,17:00-22:00",47.6627178,-122.3419463,2026-05-21 16:06:49
+Top Pot Doughnuts,cafe,Seattle,Summit Avenue East,609,+1-206-323-7841,N/A,"Mo-Fr 06:00-19:00, Sa,Su 07:00-19:00",47.6246357,-122.325475,2026-05-21 16:06:49
+Victrola Coffee Roasters,cafe,Seattle,15th Avenue East,411,+1-206-325-6520,N/A,Mo-Sa 06:00-22:00; Su 06:00-21:00,47.6223517,-122.312829,2026-05-21 16:06:49
+Van Gogh Coffeehouse,cafe,Seattle,35th Avenue Northeast,8210,N/A,N/A,"Mo-Fr 06:00-17:00; Sa,Su 07:00-17:00",47.6889264,-122.2901952,2026-05-21 16:06:49
+Stone Way Cafe,cafe,Seattle,Stone Way North,3525,+1-206-420-4435,https://www.stonewaycafe.com/,"Mo-Th 07:00-15:00; Fr-Sa,Su 07:00-17:00",47.6503315,-122.3430069,2026-05-21 16:06:49
+Starbucks,cafe,Seattle,Terry Avenue North,442,+1-206-467-4945,https://www.starbucks.com/store-locator/store/69735/terry-republican-seattle-442-terry-avenue-n-seattle-wa-981095210-us,N/A,47.6228655,-122.3369538,2026-05-21 16:06:49
+Uptown Espresso,cafe,Seattle,4th Avenue,2504,N/A,https://velvetfoam.com/,06:00-17:00,47.6169346,-122.3462858,2026-05-21 16:06:49
+Top Pot Doughnuts,cafe,Seattle,5th Avenue,2124,+1 206-728-1966,https://www.toppotdoughnuts.com/,Mo-Fr 06:00-19:00; Sa-Su 07:00-19:00,47.61515,-122.341243,2026-05-21 16:06:49
+Starbucks,cafe,Seattle,Holman Road Northwest,9999,+1-206-783-8104,https://www.starbucks.com/store-locator/store/1033269/qfc-holman-road-872-9999-holman-road-seattle-wa-98117-us,05:30-21:00,47.7015346,-122.363926,2026-05-21 16:06:49
+Cafe Javasti,cafe,Seattle,35th Avenue Northeast,8617,N/A,N/A,"Mo-Fr 06:00-17:00; Sa,Su 07:00-17:00",47.6914198,-122.290881,2026-05-21 16:06:49
+Caffe Vita,cafe,Seattle,5th Avenue North,813,N/A,N/A,Mo-Su 07:00-17:00,47.6267583,-122.347723,2026-05-21 16:06:49
+Starbucks,cafe,Seattle,26th Avenue Northeast,4634,+1-206-522-5228,https://www.starbucks.com/store-locator/store/9069/university-village-main-4634-26th-avenue-ne-seattle-wa-981055024-us,Su-Th 05:00-01:00; Fr-Sa 05:00-02:00,47.662684,-122.2997452,2026-05-21 16:06:49
+Starbucks,cafe,Seattle,East Madison Street,4000,+1-206-329-3736,https://www.starbucks.com/store-locator/store/14799/madison-park-4000-east-madison-st-seattle-wa-981123160-us,N/A,47.6341044,-122.280812,2026-05-21 16:06:49
